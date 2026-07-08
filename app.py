@@ -110,3 +110,4 @@ with gr.Blocks(title="HarmonAIze – AI Vocal Harmonizer", css="footer {visibili
 
 if __name__ == "__main__":
     demo.launch()
+# works
